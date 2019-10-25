@@ -1,0 +1,8 @@
+* [Home](https://github.com/Shrubhog/Epsilon/wiki)
+* [Installation](https://github.com/Shrubhog/Epsilon/wiki/Installation)
+  * [Setup](https://github.com/Shrubhog/Epsilon/wiki/Installation%3A-Setup)
+  * [Discord App Setup](https://github.com/Shrubhog/Epsilon/wiki/Installation%3A-Discord-App-Setup)
+  * [Configuration](https://github.com/Shrubhog/Epsilon/wiki/Installation%3A-Configuration)
+  * [Hosting](https://github.com/Shrubhog/Epsilon/wiki/Installation%3A-Hosting)
+* [Contributing](https://github.com/Shrubhog/Epsilon/wiki/Contributing)
+* [Usage](https://github.com/Shrubhog/Epsilon/wiki/Usage)
