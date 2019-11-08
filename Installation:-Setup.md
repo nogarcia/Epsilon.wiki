@@ -15,7 +15,7 @@ Unpacking objects: 100% (98/98), done.
 Epsilon is written in Python 3, and requires a lot of dependencies from pip. To install them, the following command should be sufficient.
 
 ```console
-$ pip install bs4 discord.py numexpr numpy requests
+$ pip install bs4 discord.py numexpr numpy requests hurry.filesize
 Processing /home/user/.cache/pip/wheels/a0/b0/b2/4f80b9456b87abedbc0bf2d52235414c3467d8889be38dd472/bs4-0.0.1-cp37-none-any.whl
 Collecting discord.py
   Using cached https://files.pythonhosted.org/packages/06/93/1731277bf7e9d7a0154613d632693c90cc3cdf360a904df624c8932f9337/discord.py-1.2.4-py3-none-any.whl
